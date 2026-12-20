@@ -104,7 +104,7 @@ EMPLOYEES: dict[str, dict[str, str | int | None]] = {
         "designation": "HR Executive",
         "joining_date": "2023-06-05",
         "manager_id": "EMP003",
-        "leave_balance": 10,
+        "leave_balance": 11,
     },
     "EMP009": {
         "employee_id": "EMP009",
@@ -124,7 +124,7 @@ EMPLOYEES: dict[str, dict[str, str | int | None]] = {
         "designation": "Operations Coordinator",
         "joining_date": "2024-09-16",
         "manager_id": "EMP001",
-        "leave_balance": 14,
+        "leave_balance": 12,
     },
 }
 
@@ -140,3 +140,5 @@ def get_employee(employee_id: str) -> dict[str, str | int | None]:
     if employee is None:
         raise HTTPException(status_code=404, detail="Employee not found")
     return employee
+
+#

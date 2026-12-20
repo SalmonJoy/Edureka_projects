@@ -23,6 +23,18 @@ The OpenAPI schema is available at http://127.0.0.1:8000/openapi.json.
 If Python is not on your PATH, replace `python` in the virtual environment
 creation command with the full path to your Python executable.
 
+## Run with Docker
+
+From the `emp_details` directory, build the image and start the container:
+
+```powershell
+docker build -t emp-details .
+docker run --rm -p 127.0.0.1:8000:8000 emp-details
+```
+
+Open http://127.0.0.1:8000/docs to try the API. Press Ctrl+C to stop the
+container. Rebuild the image after changing the application or dependencies.
+
 ## Look up an employee
 
 `GET /employees/{employee_id}` accepts a case-sensitive employee ID.

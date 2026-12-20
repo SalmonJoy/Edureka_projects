@@ -1,0 +1,12 @@
+models: []
+colang_version: "1.0"
+rails:
+  input:
+    flows:
+      - self check input
+  output:
+    flows:
+      - self check output
+  dialog:
+    user_messages:
+      embeddings_only: false

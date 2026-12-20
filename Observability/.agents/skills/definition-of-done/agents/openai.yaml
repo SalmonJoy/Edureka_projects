@@ -1,0 +1,3 @@
+interface:
+  display_name: "Definition of done"
+  short_description: "Run workspace regression tests after code changes"
